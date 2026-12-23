@@ -178,7 +178,7 @@ STAGE_MS = 800
 msg = ""; msg_t = 0
 btns = []
 
-SAVE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "save.json")
+SAVE = os.path.join(os.environ.get("ANDROID_PRIVATE", os.path.dirname(os.path.abspath(__file__))), "save.json")
 
 def save():
     try:
